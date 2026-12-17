@@ -1,0 +1,82 @@
+Salim ladakh
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salim's Shop</title>
+  <meta name="description" content="Salim's Shop. Seabuckthorn juice, berries and oil.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #fffaf0; color: #333; }
+    header { background: #e67e00; color: white; text-align: center; padding: 40px 20px; }
+    header h1 { font-size: 2.2rem; }
+    header p { margin-top: 10px; font-size: 1.1rem; }
+    section { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+    h2 { text-align: center; margin-bottom: 30px; color: #b35f00; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: white; border-radius: 10px; padding: 15px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; background: #eee; }
+    .card h3 { margin-top: 12px; }
+    .card .price { color: #e67e00; font-weight: bold; margin-top: 6px; font-size: 1.1rem; }
+    .card p { margin-top: 8px; font-size: 0.9rem; }
+    #contact { text-align: center; background: #fff3dc; border-radius: 10px; }
+    #contact a { color: #b35f00; font-weight: bold; }
+    footer { text-align: center; padding: 20px; background: #333; color: white; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Salim's Shop</h1>
+    <p>Pure seabuckthorn juice and berries, straight from the mountains</p>
+  </header>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="grid">
+
+      <!-- PRODUCT BOX 1: copy from this line... -->
+      <div class="card">
+        <img src="juice.jpg" alt="Seabuckthorn Juice">
+        <h3>Seabuckthorn Juice</h3>
+        <div class="price">Rs. 500 / bottle</div>
+        <p>Fresh, natural juice rich in vitamin C.</p>
+      </div>
+      <!-- ...to this line -->
+
+      <!-- PRODUCT BOX 2 -->
+      <div class="card">
+        <img src="berries.jpg" alt="Dried Seabuckthorn Berries">
+        <h3>Dried Seabuckthorn Berries</h3>
+        <div class="price">Rs. 400 / 250g</div>
+        <p>Handpicked and sun dried berries.</p>
+      </div>
+
+      <!-- PRODUCT BOX 3 -->
+      <div class="card">
+        <img src="oil.jpg" alt="Seabuckthorn Oil">
+        <h3>Seabuckthorn Oil</h3>
+        <div class="price">Rs. 700 / 30ml</div>
+        <p>Pure oil for skin and hair care.</p>
+      </div>
+
+      <!-- NEW BOXES GO ABOVE THIS LINE -->
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Order or Enquire</h2>
+    <p>To place an order, call or message us on WhatsApp.</p>
+    <p style="margin-top:10px;">Phone: <a href="tel:+910000000000">+91 00000 00000</a></p>
+    <p>WhatsApp: <a href="https://wa.me/910000000000">Chat with us</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Salim's Shop. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
